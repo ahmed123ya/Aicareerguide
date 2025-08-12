@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #2c3e50, #3498db);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+    margin-top: 50px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.career-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.career-form label {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.career-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 5px;
+}
+
+.career-form button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #3498db;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.career-form button:hover {
+    background: #2c3e50;
+}
+
+.recommendation-box {
+    margin-top: 30px;
+    background: #eaf6ff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+}
+
+.recommendation-box h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.recommendation-box p {
+    font-size: 18px;
+    color: #34495e;
+}

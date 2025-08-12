@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Career Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Career Recommender</h1>
+        
+        <form method="POST" class="career-form">
+            <label>Current Education Level:</label>
+            <input type="text" name="education" placeholder="e.g., Bachelor's in CS" required>
+
+            <label>What type of work do you enjoy?</label>
+            <input type="text" name="interest" placeholder="e.g., coding, designing" required>
+
+            <label>Which tools or languages are you familiar with?</label>
+            <input type="text" name="skills" placeholder="e.g., Python, Photoshop" required>
+
+            <label>What kind of work do you enjoy?</label>
+            <input type="text" name="work_type" placeholder="Visual, Logical, Analytical" required>
+
+            <label>Are you more interested in freelancing or a full-time job?</label>
+            <input type="text" name="preference" placeholder="Freelancing / Full-time" required>
+
+            <button type="submit">Get Recommendation</button>
+        </form>
+
+        {% if recommendation %}
+        <div class="recommendation-box">
+            <h2>Recommendation</h2>
+            <p>{{ recommendation }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
